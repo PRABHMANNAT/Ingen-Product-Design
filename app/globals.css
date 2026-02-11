@@ -1,0 +1,360 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* iNGEN Premium Design System - Apple Cockpit Aesthetic */
+:root {
+  /* Core backgrounds */
+  --background: oklch(0.08 0.01 260);
+  --background-subtle: oklch(0.1 0.01 260);
+  --foreground: oklch(0.95 0 0);
+
+
+
+
+  /* Surface system */
+  --surface: oklch(0.12 0.01 260);
+  --surface-subtle: oklch(0.1 0.01 260);
+  --surface-strong: oklch(0.14 0.01 260);
+  --surface-hover: oklch(0.16 0.01 260);
+
+  /* Card system */
+  --card: oklch(0.12 0.01 260);
+  --card-foreground: oklch(0.95 0 0);
+
+  /* Popover */
+  --popover: oklch(0.1 0.01 260);
+  --popover-foreground: oklch(0.95 0 0);
+
+  /* Primary */
+  --primary: oklch(0.95 0 0);
+  --primary-foreground: oklch(0.08 0.01 260);
+
+  /* Secondary */
+  --secondary: oklch(0.18 0.01 260);
+  --secondary-foreground: oklch(0.85 0 0);
+
+  /* Muted */
+  --muted: oklch(0.18 0.01 260);
+  --muted-foreground: oklch(0.6 0 0);
+
+  /* Accent */
+  --accent: oklch(0.18 0.01 260);
+  --accent-foreground: oklch(0.95 0 0);
+
+  /* Destructive */
+  --destructive: oklch(0.55 0.22 25);
+  --destructive-foreground: oklch(0.95 0 0);
+
+  /* Border */
+  --border: oklch(0.22 0.01 260);
+  --border-subtle: oklch(0.18 0.01 260);
+
+  /* Input */
+  --input: oklch(0.18 0.01 260);
+  --ring: oklch(0.55 0.18 250);
+
+  /* Semantic accent colors */
+  --accent-blue: oklch(0.65 0.18 250);
+  --accent-blue-subtle: oklch(0.55 0.18 250);
+  --accent-green: oklch(0.7 0.18 155);
+  --accent-green-subtle: oklch(0.6 0.15 155);
+  --accent-red: oklch(0.6 0.22 25);
+  --accent-red-subtle: oklch(0.5 0.18 25);
+  --accent-pink: oklch(0.7 0.18 330);
+  --accent-pink-subtle: oklch(0.6 0.15 330);
+  --accent-amber: oklch(0.75 0.15 75);
+  --accent-amber-subtle: oklch(0.65 0.12 75);
+
+  /* Chart colors */
+  --chart-1: oklch(0.65 0.18 250);
+  --chart-2: oklch(0.7 0.18 155);
+  --chart-3: oklch(0.75 0.15 75);
+  --chart-4: oklch(0.7 0.18 330);
+  --chart-5: oklch(0.6 0.22 25);
+
+  --radius: 0.75rem;
+
+  /* Sidebar */
+  --sidebar: oklch(0.06 0.01 260);
+  --sidebar-foreground: oklch(0.85 0 0);
+  --sidebar-primary: oklch(0.65 0.18 250);
+  --sidebar-primary-foreground: oklch(0.95 0 0);
+  --sidebar-accent: oklch(0.14 0.01 260);
+  --sidebar-accent-foreground: oklch(0.95 0 0);
+  --sidebar-border: oklch(0.18 0.01 260);
+  --sidebar-ring: oklch(0.55 0.18 250);
+}
+
+html,
+body {
+  background-color: black !important;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.dark {
+  --background: oklch(0.08 0.01 260);
+  --background-subtle: oklch(0.1 0.01 260);
+  --foreground: oklch(0.95 0 0);
+  --surface: oklch(0.12 0.01 260);
+  --surface-subtle: oklch(0.1 0.01 260);
+  --surface-strong: oklch(0.14 0.01 260);
+  --surface-hover: oklch(0.16 0.01 260);
+  --card: oklch(0.12 0.01 260);
+  --card-foreground: oklch(0.95 0 0);
+  --popover: oklch(0.1 0.01 260);
+  --popover-foreground: oklch(0.95 0 0);
+  --primary: oklch(0.95 0 0);
+  --primary-foreground: oklch(0.08 0.01 260);
+  --secondary: oklch(0.18 0.01 260);
+  --secondary-foreground: oklch(0.85 0 0);
+  --muted: oklch(0.18 0.01 260);
+  --muted-foreground: oklch(0.6 0 0);
+  --accent: oklch(0.18 0.01 260);
+  --accent-foreground: oklch(0.95 0 0);
+  --destructive: oklch(0.55 0.22 25);
+  --destructive-foreground: oklch(0.95 0 0);
+  --border: oklch(0.22 0.01 260);
+  --border-subtle: oklch(0.18 0.01 260);
+  --input: oklch(0.18 0.01 260);
+  --ring: oklch(0.55 0.18 250);
+  --sidebar: oklch(0.06 0.01 260);
+  --sidebar-foreground: oklch(0.85 0 0);
+  --sidebar-primary: oklch(0.65 0.18 250);
+  --sidebar-primary-foreground: oklch(0.95 0 0);
+  --sidebar-accent: oklch(0.14 0.01 260);
+  --sidebar-accent-foreground: oklch(0.95 0 0);
+  --sidebar-border: oklch(0.18 0.01 260);
+  --sidebar-ring: oklch(0.55 0.18 250);
+}
+
+@theme inline {
+  --font-sans: "Comfortaa", "Comfortaa Fallback", system-ui, sans-serif;
+  --font-mono: "Geist Mono", "Geist Mono Fallback", monospace;
+  --color-background: var(--background);
+  --color-background-subtle: var(--background-subtle);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-surface-strong: var(--surface-strong);
+  --color-surface-hover: var(--surface-hover);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-border-subtle: var(--border-subtle);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-accent-blue: var(--accent-blue);
+  --color-accent-blue-subtle: var(--accent-blue-subtle);
+  --color-accent-green: var(--accent-green);
+  --color-accent-green-subtle: var(--accent-green-subtle);
+  --color-accent-red: var(--accent-red);
+  --color-accent-red-subtle: var(--accent-red-subtle);
+  --color-accent-pink: var(--accent-pink);
+  --color-accent-pink-subtle: var(--accent-pink-subtle);
+  --color-accent-amber: var(--accent-amber);
+  --color-accent-amber-subtle: var(--accent-amber-subtle);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+/* Maximum boldness - using font-weight 900 (black) as base */
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  /* Maximum bold base font - using font-black (900) as default */
+  body {
+    @apply bg-background text-foreground;
+    font-weight: 900;
+  }
+
+  /* All headings use black weight */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply tracking-tight;
+    font-weight: 900;
+  }
+
+  /* Maximum bold small text */
+  small,
+  .text-xs,
+  .text-sm {
+    font-weight: 800;
+  }
+
+  /* Maximum bold labels and strong text */
+  label,
+  strong,
+  b {
+    font-weight: 900;
+  }
+
+  /* Maximum bold paragraphs */
+  p {
+    font-weight: 900;
+  }
+
+  /* Maximum bold buttons */
+  button {
+    font-weight: 900;
+  }
+
+  /* Maximum bold links */
+  a {
+    font-weight: 900;
+  }
+
+  /* Bold spans and divs with text */
+  span {
+    font-weight: inherit;
+  }
+
+  /* Bold inputs */
+  input,
+  textarea,
+  select {
+    font-weight: 800;
+  }
+
+  /* List items */
+  li {
+    font-weight: 900;
+  }
+
+  /* Table cells */
+  td,
+  th {
+    font-weight: 900;
+  }
+
+  /* Divs */
+  div {
+    font-weight: inherit;
+  }
+}
+
+/* Global premium background with vignette */
+.app-background {
+  background: radial-gradient(ellipse at 50% 30%, var(--background-subtle) 0%, var(--background) 70%);
+  position: relative;
+}
+
+.app-background::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  opacity: 0.02;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Premium scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted-foreground);
+}
+
+/* Selection styling */
+::selection {
+  background: var(--accent-blue);
+  color: white;
+}
+
+/* Focus ring */
+.focus-ring {
+  @apply outline-none ring-2 ring-accent-blue ring-offset-2 ring-offset-background;
+}
+
+/* Smooth transitions */
+.transition-premium {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Glass effect */
+.glass {
+  backdrop-filter: blur(12px);
+  background: rgba(18, 18, 24, 0.8);
+}
+
+/* Maximum bold premium text utilities */
+.text-premium {
+  font-weight: 900;
+  @apply tracking-tight;
+}
+
+.text-premium-light {
+  font-weight: 800;
+}
+
+.text-premium-bold {
+  font-weight: 900;
+  @apply tracking-tight;
+}
+
+.text-premium-display {
+  font-weight: 900;
+  @apply tracking-tighter;
+}
+
+/* Force bold utilities */
+.font-bold-force {
+  font-weight: 800 !important;
+}
+
+.font-extrabold-force {
+  font-weight: 900 !important;
+}
+
+.font-black-force {
+  font-weight: 900 !important;
+}
